@@ -14,3 +14,5 @@
 
 # Другая информация
 * [Классы](https://github.com/deley0/Distormium/wiki/Классы)
+* [Формат карт](https://github.com/deley0/Distormium/wiki/Формат-карт)
+* [Формат тайлов](https://github.com/deley0/Distormium/wiki/Формат-тайлов)
