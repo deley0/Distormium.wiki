@@ -3,7 +3,7 @@ MapPencil - инструмент для рисования на карте.
 ## Атрибуты
 Пример кода для понимания атрибутов класса: 
 
-        def __init__(self):
+    def __init__(self):
         self.selectTile = 0
         self.action = []
 
