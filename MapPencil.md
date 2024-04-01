@@ -11,5 +11,5 @@ MapPencil - инструмент для рисования на карте.
 
 * startPaint() - Начало рисования.
 * paint(x, y, map, zoom, cam, layer) - Рисование.
-* undo(map) - ctrl z
+* undo(map) - ctrl z.
 
