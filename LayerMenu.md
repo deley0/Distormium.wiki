@@ -12,3 +12,7 @@
 ## Методы
 
 * draw(tiles, layer) - Отрисовка, аргументы это тайлы и выбранный слой.
+
+## Пример
+
+![image](https://github.com/deley0/Distormium/assets/88777312/8b2fb264-3f74-439d-9d67-561257e70e68)
