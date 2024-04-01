@@ -1,1 +1,4 @@
-Welcome to the Distormium wiki!
+# Приветствую на Distormium wiki!
+
+Здесь есть информация о всех классах объектов в игре.
+
