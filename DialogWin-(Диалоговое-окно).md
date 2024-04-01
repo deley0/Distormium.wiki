@@ -1,5 +1,3 @@
-# DialogWin (Диалоговое окно)
-
 Пример кода для понимания атрибутов класса:  
 
     def __init__(self, cam):
@@ -21,7 +19,7 @@
                                   x=self.posX + self.padMini, y=self.sizeY - self.fontSize - self.padMini,
                                   multiline=True, width=self.sizeX - self.padMini)
 
-## Методы класса:
+## Методы
 
 * sizeUpdate() - Обновления размера окна, под разрешение экрана.
 * draw() - Рисование окна на экране.  
