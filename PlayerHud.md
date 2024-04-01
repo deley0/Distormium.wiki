@@ -22,3 +22,7 @@ PlayerHud - показывает hp всех персонажей в коман�
 
 * update(players) - Обновление hp для hp бара, аргумент players, это персонажи, нужны чтобы взять у них значения hp.
 * draw(isGameOver, restart) - Отрисовка hud.
+
+## Пример
+
+![image](https://github.com/deley0/Distormium/assets/88777312/acef313d-0c69-45d7-9989-39c2e9f437d3)
