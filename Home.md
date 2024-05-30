@@ -9,6 +9,7 @@
 3. colorama
 4. pypresence
 5. numpy
+6. pillow
 
 Если вы хотите создать билд, вам может понадобиться pyinstaller.
 
